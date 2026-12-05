@@ -1,10 +1,34 @@
-Index
+# Kanta Umezawa (@kanta13jp1)
 
-[kanta13jp1](https://kanta13jp1.github.io/)の個人的なメモ帳です ✍🏻
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）の実測検証ポートフォリオ＆公開チャネルハブです。
 
-- [このサイトのソースコード](https://github.com/kanta13jp1/kanta13jp1.github.io)
+- [About Me & Engineering Focus](./about)
+- [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
 
-# Index
+## Featured Projects & Open Source
+
+- [my_web_app (自分株式会社)](https://my-web-app-b67f4.web.app/) ([GitHub](https://github.com/kanta13jp1/my_web_app)) — Flutter Web + Supabase によるタスク・家計・日記・AIワークスペース
+- [agent-skills](https://github.com/kanta13jp1/agent-skills) (MIT) — Claude Code / Codex / Antigravity / Gemini CLI / Cursor 向け決定論 CLI ガードレール集
+- [ai-park](https://kanta13jp1.github.io/ai-park/) ([GitHub](https://github.com/kanta13jp1/ai-park)) — Next.js 製 AI 学習・管理コンソール
+- [omochi-tune](https://kanta13jp1.github.io/omochi-tune/) ([GitHub](https://github.com/kanta13jp1/omochi-tune)) — タロットイベント公式サイト＆自動視覚回帰パイプライン
+- [HexCiv Mini](https://kanta13jp1.github.io/HexCivMini/) ([GitHub](https://github.com/kanta13jp1/HexCivMini)) — Unity WebGL 10ターン制ヘックス戦略ミニゲーム
+- [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) — 軽量 WordPress プラグイン 2 作
+
+## Public Channels
+
+| Platform | Handle / Link | Focus |
+|---|---|---|
+| GitHub | [github.com/kanta13jp1](https://github.com/kanta13jp1) | OSS・個人開発リポジトリ・プロフィール看板 |
+| X (Main) | [@kanta13jp1](https://x.com/kanta13jp1) | 個人開発・AIエージェントガードレール・検証ログ |
+| Zenn | [zenn.dev/kanta13jp1](https://zenn.dev/kanta13jp1) | 技術深掘り・一次情報ベンチマーク検証 |
+| dev.to | [dev.to/kanta13jp1](https://dev.to/kanta13jp1) | 英語技術ログ・ワークフロー設計 |
+| Hashnode | [kanta13jp1.hashnode.dev](https://kanta13jp1.hashnode.dev/) | Canonical 連動アーキテクチャ解説 |
+| note | [note.com/kanta0930](https://note.com/kanta0930) | 日々の実践記録・AI運用ノート |
+| YouTube | [@kanta13jp12](https://www.youtube.com/@kanta13jp12) | 3DCG・WebGL・Blender ショーケース |
+| Bluesky | [@kanta13jp.bsky.social](https://bsky.app/profile/kanta13jp.bsky.social) | 日本語短文アップデート |
+
+# Archive / Study Notes
+
 - [About](./about)
 
 ## [Pages](./pages)
