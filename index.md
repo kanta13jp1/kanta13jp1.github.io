@@ -12,7 +12,13 @@
 - [ai-park](https://kanta13jp1.github.io/ai-park/) ([GitHub](https://github.com/kanta13jp1/ai-park)) — Next.js 製 AI 学習・管理コンソール
 - [omochi-tune](https://kanta13jp1.github.io/omochi-tune/) ([GitHub](https://github.com/kanta13jp1/omochi-tune)) — タロットイベント公式サイト＆自動視覚回帰パイプライン
 - [HexCiv Mini](https://kanta13jp1.github.io/HexCivMini/) ([GitHub](https://github.com/kanta13jp1/HexCivMini)) — Unity WebGL 10ターン制ヘックス戦略ミニゲーム
-- [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) — 軽量 WordPress プラグイン 2 作
+- [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) — 軽量 WordPress プラグイン 2 作（GPL-2.0・CHANGELOG 1.1・SUPPORT.md 整備済）
+
+## Latest Verified Guides (2026-12)
+
+- [5 Design Rules for Sharing a Single Source-of-Truth Master Across Humans and Multiple AI Agents](https://dev.to/kanta13jp1/5-design-rules-for-sharing-a-single-source-of-truth-master-across-humans-and-multiple-ai-agents-4ko6) — dev.to
+- [Turning Every User Question Into Self-Serve Documentation: A Practical KCS Support Loop for Solo Developers](https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp) — dev.to
+- [Flutter Cross-Platform Release Checklist (Web / iOS / Android)](https://zenn.dev/kanta13jp1/articles/cross-platform-release-checklist) — Zenn
 
 ## Public Channels
 
