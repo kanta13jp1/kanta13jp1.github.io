@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII ガバナンスの実測検証ポートフォリオ＆公開チャネルハブ（76柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience の実測検証ポートフォリオ＆公開チャネルハブ（78柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -20,6 +20,7 @@
 - [Turning Every User Question Into Self-Serve Documentation: A Practical KCS Support Loop for Solo Developers](https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp) — dev.to
 - [Flutter Cross-Platform Release Checklist (Web / iOS / Android)](https://zenn.dev/kanta13jp1/articles/cross-platform-release-checklist) — Zenn
 - [AIエージェントの安全境界とシークレット防御を保つ日常ガードレール実践](https://my-web-app-b67f4.web.app/blog/post?id=d9d2ad9a-5d94-45ed-be2d-f1f5e0753959) — 自分株式会社公式ブログ
+- [Zero-PII原則とデータ最小化に基づく個人開発のプライバシー統制点検](https://my-web-app-b67f4.web.app/blog/post?id=840887ac-8551-4d9b-8a8a-cdaab04323ce) — 自分株式会社公式ブログ
 
 ## Public Channels
 
