@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）の実測検証ポートフォリオ＆公開チャネルハブです。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII ガバナンスの実測検証ポートフォリオ＆公開チャネルハブ（76柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -19,6 +19,7 @@
 - [5 Design Rules for Sharing a Single Source-of-Truth Master Across Humans and Multiple AI Agents](https://dev.to/kanta13jp1/5-design-rules-for-sharing-a-single-source-of-truth-master-across-humans-and-multiple-ai-agents-4ko6) — dev.to
 - [Turning Every User Question Into Self-Serve Documentation: A Practical KCS Support Loop for Solo Developers](https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp) — dev.to
 - [Flutter Cross-Platform Release Checklist (Web / iOS / Android)](https://zenn.dev/kanta13jp1/articles/cross-platform-release-checklist) — Zenn
+- [AIエージェントの安全境界とシークレット防御を保つ日常ガードレール実践](https://my-web-app-b67f4.web.app/blog/post?id=d9d2ad9a-5d94-45ed-be2d-f1f5e0753959) — 自分株式会社公式ブログ
 
 ## Public Channels
 
