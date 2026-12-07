@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching の実測検証ポートフォリオ＆公開チャネルハブ（82柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues の実測検証ポートフォリオ＆公開チャネルハブ（83柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -12,7 +12,7 @@
 - [ai-park](https://kanta13jp1.github.io/ai-park/) ([GitHub](https://github.com/kanta13jp1/ai-park)) — Next.js 製 AI 学習・管理コンソール
 - [omochi-tune](https://kanta13jp1.github.io/omochi-tune/) ([GitHub](https://github.com/kanta13jp1/omochi-tune)) — タロットイベント公式サイト＆自動視覚回帰パイプライン
 - [HexCiv Mini](https://kanta13jp1.github.io/HexCivMini/) ([GitHub](https://github.com/kanta13jp1/HexCivMini)) — Unity WebGL 10ターン制ヘックス戦略ミニゲーム
-- [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) — 軽量 WordPress プラグイン 2 作（GPL-2.0・CHANGELOG 1.1・SUPPORT.md 整備済）
+- [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) — 軽量 WordPress プラグイン 2 作（GPL-2.0・CHANGELOG 1.1・SUPPORT.md・CI最小権限強化済）
 
 ## Latest Verified Guides (2026-12)
 
