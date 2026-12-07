@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues の実測検証ポートフォリオ＆公開チャネルハブ（83柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization の実測検証ポートフォリオ＆公開チャネルハブ（85柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -19,7 +19,8 @@
 - [5 Design Rules for Sharing a Single Source-of-Truth Master Across Humans and Multiple AI Agents](https://dev.to/kanta13jp1/5-design-rules-for-sharing-a-single-source-of-truth-master-across-humans-and-multiple-ai-agents-4ko6) — dev.to
 - [Turning Every User Question Into Self-Serve Documentation: A Practical KCS Support Loop for Solo Developers](https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp) — dev.to
 - [Flutter Cross-Platform Release Checklist (Web / iOS / Android)](https://zenn.dev/kanta13jp1/articles/cross-platform-release-checklist) — Zenn
-- [PostgreSQL FTSとpg_trgmで検索ゼロ件を減らす個人開発プロダクトの検索品質運用](https://my-web-app-b67f4.web.app/blog/post?id=9f01be26-8824-4830-8956-0a22bea9540e) — 自分株式会社公式ブログ
+- [X収益化（Original Content Rewards）と一次検証型発信の設計](https://my-web-app-b67f4.web.app/blog/post?id=086faca4-ca61-4145-a477-a531c70f489f) — 自分株式会社公式ブログ
+- [Hugging Face Hubとオープンウェイト安全運用の3原則](https://my-web-app-b67f4.web.app/blog/post?id=b7d63379-3cd0-4c5d-a105-cb52e531d50d) — 自分株式会社公式ブログ
 - [OpenFeatureと段階的ロールアウトで無停止リリースと即時停止を両立する運用設計](https://my-web-app-b67f4.web.app/blog/post?id=9924cbc4-a262-421a-8ce4-e9b487170739) — 自分株式会社公式ブログ
 
 ## Public Channels
