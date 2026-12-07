@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM（YAML Properties・JSON Canvas 1.0）の実測検証ポートフォリオ＆公開チャネルハブ（87柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（47公開リポ・バイト一致同期）の実測検証ポートフォリオ＆公開チャネルハブ（88柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -15,6 +15,9 @@
 - [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) — 軽量 WordPress プラグイン 2 作（GPL-2.0・CHANGELOG 1.1・SUPPORT.md・CI最小権限強化済）
 
 ## Latest Verified Guides (2026-12)
+
+- [GitHubアカウント全体・Profile README・47公開リポジトリを横断整備する運用設計](https://my-web-app-b67f4.web.app/blog/post?id=e3445777-eb02-4bba-864c-3100921b380e) — 自分株式会社公式ブログ
+- [Running an Obsidian Vault as a Local-First Knowledge Graph for Multi-Agent Workflows](https://dev.to/kanta13jp1/running-an-obsidian-vault-as-a-local-first-knowledge-graph-for-multi-agent-workflows-yaml-47k) — dev.to
 
 - [Obsidian VaultをローカルファーストのAI協調知識基盤にする設計（YAMLプロパティ・WikiLink監査・JSON Canvas 1.0）](https://my-web-app-b67f4.web.app/blog/post?id=6bcf4d1a-2555-4957-9289-5b35af507167) — 自分株式会社公式ブログ
 - [Auditing a Live Flutter/Supabase/Firebase App with a Multi-Agent Swarm: 3 Low-Risk Cost Fixes That Needed Zero Infrastructure Downtime](https://dev.to/kanta13jp1/auditing-a-live-fluttersupabasefirebase-app-with-a-multi-agent-swarm-3-low-risk-cost-fixes-that-4445) — dev.to
