@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC の実測検証ポートフォリオ＆公開チャネルハブ（86柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM（YAML Properties・JSON Canvas 1.0）の実測検証ポートフォリオ＆公開チャネルハブ（87柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -15,6 +15,9 @@
 - [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) — 軽量 WordPress プラグイン 2 作（GPL-2.0・CHANGELOG 1.1・SUPPORT.md・CI最小権限強化済）
 
 ## Latest Verified Guides (2026-12)
+
+- [Obsidian VaultをローカルファーストのAI協調知識基盤にする設計（YAMLプロパティ・WikiLink監査・JSON Canvas 1.0）](https://my-web-app-b67f4.web.app/blog/post?id=6bcf4d1a-2555-4957-9289-5b35af507167) — 自分株式会社公式ブログ
+- [Auditing a Live Flutter/Supabase/Firebase App with a Multi-Agent Swarm: 3 Low-Risk Cost Fixes That Needed Zero Infrastructure Downtime](https://dev.to/kanta13jp1/auditing-a-live-fluttersupabasefirebase-app-with-a-multi-agent-swarm-3-low-risk-cost-fixes-that-4445) — dev.to
 
 - [5 Design Rules for Sharing a Single Source-of-Truth Master Across Humans and Multiple AI Agents](https://dev.to/kanta13jp1/5-design-rules-for-sharing-a-single-source-of-truth-master-across-humans-and-multiple-ai-agents-4ko6) — dev.to
 - [Turning Every User Question Into Self-Serve Documentation: A Practical KCS Support Loop for Solo Developers](https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp) — dev.to
