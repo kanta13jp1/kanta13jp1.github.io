@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（47公開リポ・バイト一致同期）の実測検証ポートフォリオ＆公開チャネルハブ（88柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（公開23リポ〔現役20+Archiveフォーク3〕・第22柱OSS 4リポ計測・バイト一致同期）/ Blender 5.3 ヘッドレスCLI・bpy・USD/glTF 3D制作パイプラインの実測検証ポートフォリオ＆公開チャネルハブ（89柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -12,11 +12,13 @@
 - [ai-park](https://kanta13jp1.github.io/ai-park/) ([GitHub](https://github.com/kanta13jp1/ai-park)) — Next.js 製 AI 学習・管理コンソール
 - [omochi-tune](https://kanta13jp1.github.io/omochi-tune/) ([GitHub](https://github.com/kanta13jp1/omochi-tune)) — タロットイベント公式サイト＆自動視覚回帰パイプライン
 - [HexCiv Mini](https://kanta13jp1.github.io/HexCivMini/) ([GitHub](https://github.com/kanta13jp1/HexCivMini)) — Unity WebGL 10ターン制ヘックス戦略ミニゲーム
-- [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) — 軽量 WordPress プラグイン 2 作（GPL-2.0・CHANGELOG 1.1・SUPPORT.md・CI最小権限強化済）
+- [copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai) / [open-now-japan](https://github.com/kanta13jp1/open-now-japan) / [antigravity-guide](https://kanta13jp1.github.io/antigravity-guide/) — 第22柱 OSS 計測対象へ統合済みの軽量 WordPress プラグイン 2 作（GPL-2.0）と Antigravity ガイド
 
 ## Latest Verified Guides (2026-12)
 
-- [GitHubアカウント全体・Profile README・47公開リポジトリを横断整備する運用設計](https://my-web-app-b67f4.web.app/blog/post?id=e3445777-eb02-4bba-864c-3100921b380e) — 自分株式会社公式ブログ
+- [Blender 5.3 ヘッドレス CLI と Python 自動化で再現性の高い 3D アセット制作基盤を整えた記録](https://my-web-app-b67f4.web.app/blog/post?id=b6aa2f7d-e6c7-49cd-83b6-516b6124b4e2) — 自分株式会社公式ブログ
+- [GitHub 全 58 リポジトリを棚卸しし、削除ゼロの非公開アーカイブ化と OSS 計測拡張を完了した記録](https://my-web-app-b67f4.web.app/blog/post?id=b6bf342b-945d-475e-a167-d7eae00c97bb) — 自分株式会社公式ブログ
+- [GitHubアカウント全体・Profile README・公開リポジトリを横断整備する運用設計](https://my-web-app-b67f4.web.app/blog/post?id=e3445777-eb02-4bba-864c-3100921b380e) — 自分株式会社公式ブログ
 - [Running an Obsidian Vault as a Local-First Knowledge Graph for Multi-Agent Workflows](https://dev.to/kanta13jp1/running-an-obsidian-vault-as-a-local-first-knowledge-graph-for-multi-agent-workflows-yaml-47k) — dev.to
 
 - [Obsidian VaultをローカルファーストのAI協調知識基盤にする設計（YAMLプロパティ・WikiLink監査・JSON Canvas 1.0）](https://my-web-app-b67f4.web.app/blog/post?id=6bcf4d1a-2555-4957-9289-5b35af507167) — 自分株式会社公式ブログ
