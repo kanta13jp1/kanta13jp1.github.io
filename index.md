@@ -16,6 +16,13 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [2026-12-09 日次運用ダイジェスト #08：第85柱過去最高更新・100柱連続防衛・YouTube/note/Zenn/TikTok検証報告](https://my-web-app-b67f4.web.app/blog/post?id=12551499-d502-47b0-8689-d90a0b37e282) — 自分株式会社公式ブログ
+- [第85柱を最優先柱として毎日過去最高を更新しX収益化要件へ到達する運用設計](https://my-web-app-b67f4.web.app/blog/post?id=6d09f32a-03a4-4ab4-ad0f-43469dbd1764) — 自分株式会社公式ブログ
+- [ブックマーク数がいいね数を上回るX技術発信の3つの構成型（実測分析と転用基準）](https://my-web-app-b67f4.web.app/blog/post?id=3eaca0d9-a3c6-4e0d-afb8-62c67eb3733f) — 自分株式会社公式ブログ
+- [学習用の資料を探す：Gemini Notebookの教科書一覧と引用確認の境界](https://zenn.dev/kanta13jp1/articles/gemini-notebook-textbook-citation) — Zenn
+- [Null vs. Zero: Guardrails for Reliable Multi-Channel Analytics Pipelines](https://dev.to/kanta13jp1/null-vs-zero-guardrails-for-reliable-multi-channel-analytics-pipelines-1meo) — dev.to
+- [Single-Code Procedural 3D Video Pipelines: Automated -14 LUFS Audio and Contact-Sheet Gates](https://dev.to/kanta13jp1/single-code-procedural-3d-video-pipelines-automated-14-lufs-audio-and-contact-sheet-gates-4ggm) — dev.to
+
 - [換気・洗剤安全と定位置リセットで続ける毎日の掃除・片づけ運用基準](https://my-web-app-b67f4.web.app/blog/post?id=73d54c86-6a98-4a5b-ad14-969a4ac0b278) — 自分株式会社公式ブログ
 - [床置きゼロと不明袋の当日処分で迷いを減らすミニマル片付け運用と3R整理設計](https://my-web-app-b67f4.web.app/blog/post?id=064e00bd-7f89-4d86-9125-5c40d22a8eb9) — 自分株式会社公式ブログ
 - [Microsoft Azureを個人開発で安全に運用するAlways Free・Entra認証・Budgets設計基準](https://my-web-app-b67f4.web.app/blog/post?id=d3763c38-3fd5-4d9d-9853-3713964588cd) — 自分株式会社公式ブログ
