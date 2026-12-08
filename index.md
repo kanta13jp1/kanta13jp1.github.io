@@ -16,6 +16,12 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [ブックマークと収益化要件を伸ばすX技術発信の3構成――最新アルゴリズムと新機能検証からの実践設計](https://my-web-app-b67f4.web.app/blog/post?id=fddbcf4a-83dc-4d65-8b31-ea152574e86f) — 自分株式会社公式ブログ
+- [メッシュVPNの個人環境をゼロトラストで運用するACL最小権限と公開境界のチェック基準](https://my-web-app-b67f4.web.app/blog/post?id=be8f7719-9272-42c5-82f7-17cd07447ce7) — 自分株式会社公式ブログ
+- [Google Colab CLIのクラウドGPU割当で無制限リトライと止め忘れを防ぐFinOps運用設計](https://my-web-app-b67f4.web.app/blog/post?id=802f644b-fbdb-40f1-9914-f5cf3b794f55) — 自分株式会社公式ブログ
+- [AI音楽生成の商用権利境界と-14 LUFS音質チェックを分離して安全に運用する設計](https://my-web-app-b67f4.web.app/blog/post?id=8a227ead-0ee6-48c3-89cd-719320326bf7) — 自分株式会社公式ブログ
+- [Hugging Face HubとGGUFモデル利用で守るべきライセンス境界とSHA-256検証の運用手順](https://my-web-app-b67f4.web.app/blog/post?id=2f151c7a-54da-4ed7-9940-9bb1cc011906) — 自分株式会社公式ブログ
+
 - [2026-12-09 日次運用ダイジェスト #08：第85柱過去最高更新・100柱連続防衛・YouTube/note/Zenn/TikTok検証報告](https://my-web-app-b67f4.web.app/blog/post?id=12551499-d502-47b0-8689-d90a0b37e282) — 自分株式会社公式ブログ
 - [第85柱を最優先柱として毎日過去最高を更新しX収益化要件へ到達する運用設計](https://my-web-app-b67f4.web.app/blog/post?id=6d09f32a-03a4-4ab4-ad0f-43469dbd1764) — 自分株式会社公式ブログ
 - [ブックマーク数がいいね数を上回るX技術発信の3つの構成型（実測分析と転用基準）](https://my-web-app-b67f4.web.app/blog/post?id=3eaca0d9-a3c6-4e0d-afb8-62c67eb3733f) — 自分株式会社公式ブログ
