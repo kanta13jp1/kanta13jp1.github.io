@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（公開23リポ〔現役20+Archiveフォーク3〕・第22柱OSS 4リポ計測・バイト一致同期）/ Blender 5.3 ヘッドレスCLI・bpy・USD/glTF 3D制作 / Three.js 0.187.0・WebGL2 単一HTML・幾何監査パイプラインの実測検証ポートフォリオ＆公開チャネルハブ（90柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（公開23リポ〔現役20+Archiveフォーク3〕・第22柱OSS 4リポ計測・バイト一致同期）/ Blender 5.3 ヘッドレスCLI・bpy・USD/glTF 3D制作 / Three.js 0.187.0・WebGL2 単一HTML・幾何監査 / Suno AI音楽生成・商用権境界＆-14 LUFS音質QCの実測検証ポートフォリオ＆公開チャネルハブ（91柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -16,6 +16,8 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [Suno 公式規約とヘルプ一次資料から整理する AI 音楽生成の商用・著作権境界と安全運用](https://my-web-app-b67f4.web.app/blog/post?id=7666bcef-38b0-438e-b189-a88f79a75b75) — 自分株式会社公式ブログ
+- [個人開発者のための 3 系統 AI 音楽制作アーキテクチャ——生演奏・決定論 DSP・クラウド生成の責務分離](https://my-web-app-b67f4.web.app/blog/post?id=86bda355-1ffc-492f-be45-edf0fc864569) — 自分株式会社公式ブログ
 - [Three.js 0.187.0 と WebGL 2.0 単一 HTML 基盤に 7 種類の機械幾何・Look-Dev 自己検証を組み込んだ記録](https://my-web-app-b67f4.web.app/blog/post?id=759bd2fa-b1bf-4563-838c-833d3c33123b) — 自分株式会社公式ブログ
 - [90 本の運用柱を破綻させずに回す「未計測 null 厳守」と非破壊リポジトリ整理の実務設計](https://my-web-app-b67f4.web.app/blog/post?id=e7588949-2997-44c0-9e1f-149e14d1139a) — 自分株式会社公式ブログ
 - [Blender 5.3 ヘッドレス CLI と Python 自動化で再現性の高い 3D アセット制作基盤を整えた記録](https://my-web-app-b67f4.web.app/blog/post?id=b6aa2f7d-e6c7-49cd-83b6-516b6124b4e2) — 自分株式会社公式ブログ
