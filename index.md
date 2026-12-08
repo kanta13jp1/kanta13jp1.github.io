@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（公開23リポ〔現役20+Archiveフォーク3〕・第22柱OSS 4リポ計測・バイト一致同期）/ Blender 5.3 ヘッドレスCLI・bpy・USD/glTF 3D制作 / Three.js 0.187.0・WebGL2 単一HTML・幾何監査 / Suno AI音楽生成・商用権境界＆-14 LUFS音質QC / Google Colab CLI 0.8.1・GPU Watchdog＆CU FinOps運用 / Tailscale 1.106.4・ACL・Serve/Funnelゼロトラスト運用 / Sculta v0.4.6 WASM＆stdio MCP水密3Dモデリング（GPL外部ツール境界）/ Google Flow（Omni Flash 1.2 / Veo 3.1 Lite）クレジットFinOps＆Tier 2 AI動画品質管理 / Google Cloud（`gcloud 572.0.0`・Always Free・IAM/ADC最小権限・Billing通知FinOps・Well-Architected運用）/ AWS（`aws-cli/2.31.8`・Free Plan `$200`/6カ月・Always Free 30+・IAM一時認証/MFA・S3 Block Public Access・Budgets運用）の実測検証ポートフォリオ＆公開チャネルハブ（97柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（公開23リポ〔現役20+Archiveフォーク3〕・第22柱OSS 4リポ計測・バイト一致同期）/ Blender 5.3 ヘッドレスCLI・bpy・USD/glTF 3D制作 / Three.js 0.187.0・WebGL2 単一HTML・幾何監査 / Suno AI音楽生成・商用権境界＆-14 LUFS音質QC / Google Colab CLI 0.8.1・GPU Watchdog＆CU FinOps運用 / Tailscale 1.106.4・ACL・Serve/Funnelゼロトラスト運用 / Sculta v0.4.6 WASM＆stdio MCP水密3Dモデリング（GPL外部ツール境界）/ Google Flow（Omni Flash 1.2 / Veo 3.1 Lite）クレジットFinOps＆Tier 2 AI動画品質管理 / Google Cloud（`gcloud 572.0.0`・Always Free・IAM/ADC最小権限・Billing通知FinOps・Well-Architected運用）/ AWS（`aws-cli/2.31.8`・Free Plan `$200`/6カ月・Always Free 30+・IAM一時認証/MFA・S3 Block Public Access・Budgets運用）/ Azure（Always Free/12カ月枠・Entra Managed ID/RBAC・Key Vault・Container Apps・Cost Budgets・Well-Architected 5本柱運用）の実測検証ポートフォリオ＆公開チャネルハブ（98柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -16,6 +16,7 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [Microsoft Azureを個人開発で安全に運用するAlways Free・Entra認証・Budgets設計基準](https://my-web-app-b67f4.web.app/blog/post?id=d3763c38-3fd5-4d9d-9853-3713964588cd) — 自分株式会社公式ブログ
 - [AWSを個人開発で安全に運用するためのFree Plan・一時認証・S3公開遮断の設計基準](https://my-web-app-b67f4.web.app/blog/post?id=50cd3d36-c32d-4bb3-9ede-f0e4a13f2a2f) — 自分株式会社公式ブログ
 - [Google Cloudを個人開発で安全に運用するための無料枠・IAM・予算アラート設計](https://my-web-app-b67f4.web.app/blog/post?id=2910e41a-81fc-4c7c-992d-bd0fe6318e46) — 自分株式会社公式ブログ
 - [Google FlowでAI動画制作を無駄なく回すクレジット節約・品質管理チェックリスト](https://my-web-app-b67f4.web.app/blog/post?id=76a368dd-58c7-4f2f-8d71-9a0957d5e380) — 自分株式会社公式ブログ
