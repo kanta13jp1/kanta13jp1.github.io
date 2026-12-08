@@ -1,6 +1,6 @@
 # Kanta Umezawa (@kanta13jp1)
 
-個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（公開23リポ〔現役20+Archiveフォーク3〕・第22柱OSS 4リポ計測・バイト一致同期）/ Blender 5.3 ヘッドレスCLI・bpy・USD/glTF 3D制作 / Three.js 0.187.0・WebGL2 単一HTML・幾何監査 / Suno AI音楽生成・商用権境界＆-14 LUFS音質QC / Google Colab CLI 0.8.1・GPU Watchdog＆CU FinOps運用の実測検証ポートフォリオ＆公開チャネルハブ（92柱体制）です。
+個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）・WCAG 2.2 AA / OWASP LLM Top 10 / Zero-PII / Supply-Chain SBOM / Chaos・Resilience / Diátaxis・MADR / OpenFeature / FTS Search / RFC 9111 Edge Caching / Idempotent Async Queues / Hugging Face Hub・Model Cards / X Original-Verification Monetization / Muse×Antigravity Audio QC / Obsidian Vault PKM / GitHub横断ポートフォリオ運用（公開23リポ〔現役20+Archiveフォーク3〕・第22柱OSS 4リポ計測・バイト一致同期）/ Blender 5.3 ヘッドレスCLI・bpy・USD/glTF 3D制作 / Three.js 0.187.0・WebGL2 単一HTML・幾何監査 / Suno AI音楽生成・商用権境界＆-14 LUFS音質QC / Google Colab CLI 0.8.1・GPU Watchdog＆CU FinOps運用 / Tailscale 1.106.4・ACL・Serve/Funnelゼロトラスト運用の実測検証ポートフォリオ＆公開チャネルハブ（93柱体制）です。
 
 - [About Me & Engineering Focus](./about)
 - [Source Repository (kanta13jp1.github.io)](https://github.com/kanta13jp1/kanta13jp1.github.io)
@@ -16,6 +16,7 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [Windows実機Tailscale 1.106.4のゼロトラスト運用とACL・Serve/Funnel・Personal無料枠の最新境界整理](https://my-web-app-b67f4.web.app/blog/post?id=63f51d21-33dd-40da-bc23-7511990a7b16) — 自分株式会社公式ブログ
 - [Google Colab CLI 0.8.1 とクラウド GPU 実行基盤を安全に運用するための Watchdog・停止保証・CU 予実管理](https://my-web-app-b67f4.web.app/blog/post?id=8ace796f-5cd9-4186-964c-c147e5021f5d) — 自分株式会社公式ブログ
 - [Drama-3-Japanese GGUF を Colab A100 で実地検証して分かった README 差分とボイスクローン実測](https://my-web-app-b67f4.web.app/blog/post?id=f43b30c9-2556-49e6-8622-162ca40edf80) — 自分株式会社公式ブログ
 - [Suno 公式規約とヘルプ一次資料から整理する AI 音楽生成の商用・著作権境界と安全運用](https://my-web-app-b67f4.web.app/blog/post?id=7666bcef-38b0-438e-b189-a88f79a75b75) — 自分株式会社公式ブログ
