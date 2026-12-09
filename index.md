@@ -16,6 +16,7 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [読書・公式アカデミー学習を止めない10ゲート監視と未確認null分離設計](https://my-web-app-b67f4.web.app/blog/post?id=62726e84-92b5-41f6-aa92-ffa947220902) — Clean Blog
 - [海外AI一次仕様（Agent Skills・MCP 2025-11-25・Claude Code・OWASP LLM Top 10）直接検証と集計遅延ゼロの常設監視設計](https://my-web-app-b67f4.web.app/blog/post?id=d3978d1d-6f54-40c1-b38f-7ec2c3ab3943) — Clean Blog
 - [強い言い切りポジション型と短文リアル反応型の使い分け——X検証ベンチマーク追加分析](https://my-web-app-b67f4.web.app/blog/post?id=02f0e0fd-75f4-4274-9197-576083a02e82) — Clean Blog
 - [収益化基盤の「未確定売上を0にしない」10ゲート常設監視と集計遅延解消の実務設計](https://my-web-app-b67f4.web.app/blog/post?id=325c973e-6533-4645-a9e9-69a3874bd330) — Clean Blog
