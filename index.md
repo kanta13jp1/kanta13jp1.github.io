@@ -16,6 +16,10 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [X収益化と保存率を同時に引き上げる「結論先出し＋用語定義」と「現場問いかけ」の実践設計](https://my-web-app-b67f4.web.app/blog/post?id=860a01fe-9c21-4050-9d89-8cd6324ca193) — 自分株式会社公式ブログ
+- [無料体験と有料価値の境界を明確にし、月次支出削減・返済管理と同じ規律で個人開発の収益化を設計する](https://my-web-app-b67f4.web.app/blog/post?id=b0e26e9b-f7e4-495e-9a74-a9b2a550dea1) — 自分株式会社公式ブログ
+- [一次仕様を直接読んで実務に落とす：WCAG 2.2・OpenFeature・SLSA v1.0・Dart Format 4基準の共通原則](https://my-web-app-b67f4.web.app/blog/post?id=6c589ffe-95c7-4fe0-9d8e-7423bb27acf3) — 自分株式会社公式ブログ
+- [複数リポジトリを横断開発するときに必須となる隔離・タイムアウト即停止・未確認null保護](https://my-web-app-b67f4.web.app/blog/post?id=c0b0d1f2-2ca1-4658-b5b4-500904898cbe) — 自分株式会社公式ブログ
 - [ブックマークと収益化要件を伸ばすX技術発信の3構成――最新アルゴリズムと新機能検証からの実践設計](https://my-web-app-b67f4.web.app/blog/post?id=fddbcf4a-83dc-4d65-8b31-ea152574e86f) — 自分株式会社公式ブログ
 - [メッシュVPNの個人環境をゼロトラストで運用するACL最小権限と公開境界のチェック基準](https://my-web-app-b67f4.web.app/blog/post?id=be8f7719-9272-42c5-82f7-17cd07447ce7) — 自分株式会社公式ブログ
 - [Google Colab CLIのクラウドGPU割当で無制限リトライと止め忘れを防ぐFinOps運用設計](https://my-web-app-b67f4.web.app/blog/post?id=802f644b-fbdb-40f1-9914-f5cf3b794f55) — 自分株式会社公式ブログ
