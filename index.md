@@ -16,6 +16,8 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [強い言い切りポジション型と短文リアル反応型の使い分け——X検証ベンチマーク追加分析](https://my-web-app-b67f4.web.app/blog/post?id=02f0e0fd-75f4-4274-9197-576083a02e82) — Clean Blog
+- [収益化基盤の「未確定売上を0にしない」10ゲート常設監視と集計遅延解消の実務設計](https://my-web-app-b67f4.web.app/blog/post?id=325c973e-6533-4645-a9e9-69a3874bd330) — Clean Blog
 - [そのまま使える「null厳守・10ゲート監視・遅延切り分け」実務設計キット](https://note.com/kanta0930/n/ne241e580bee4) — note
 - [100テーマを毎日破綻させずに回す「除外タグ分離」と個人検証の発信ルール](https://note.com/kanta0930/n/n15b09d02fe08) — note
 - [未確認データを「0」にしない設計原則——集計遅延と計測漏れを防ぐ日次監視の基本](https://note.com/kanta0930/n/na34e942f08df) — note
