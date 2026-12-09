@@ -16,6 +16,8 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [課題直結OSSの無料公開宣言とAI委任の実証ビジュアルに見るX発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e64becff-bc72-47ae-b040-9ef5a6000525) — 自分株式会社公式ブログ
+- [TikTok Studio の集計遅延を動画別スナップショット差分で解消した監視設計](https://my-web-app-b67f4.web.app/blog/post?id=bdf3f9c4-539f-4916-82b4-4efc269a202e) — 自分株式会社公式ブログ
 - [技術ツールの強い言い切り推奨と「軽量性」の実測短評に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=d96708e2-6c3c-4637-9ec4-95cab360298f) — 自分株式会社公式ブログ
 - [収益舞台裏の泥臭い開示とローカル応用連想に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e90775c4-d93e-409f-9e56-3c790bbb5c99) — 自分株式会社公式ブログ
 - [自分株式会社 Windows アプリ v1.0.13.1 を Cloud-First 不変タグで週次公開しました](https://my-web-app-b67f4.web.app/blog/post?id=551ce6f4-9f79-4966-8443-b7a4fe1d4800) — 自分株式会社公式ブログ
