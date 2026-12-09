@@ -16,6 +16,9 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [そのまま使える「null厳守・10ゲート監視・遅延切り分け」実務設計キット](https://note.com/kanta0930/n/ne241e580bee4) — note
+- [100テーマを毎日破綻させずに回す「除外タグ分離」と個人検証の発信ルール](https://note.com/kanta0930/n/n15b09d02fe08) — note
+- [未確認データを「0」にしない設計原則——集計遅延と計測漏れを防ぐ日次監視の基本](https://note.com/kanta0930/n/na34e942f08df) — note
 - [Eliminating Telemetry Lag on Meta-Monitors Without Fabricating Zeroes](https://dev.to/kanta13jp1/eliminating-telemetry-lag-on-meta-monitors-without-fabricating-zeroes-2kde) — dev.to
 - [Handling Paid API Cutoffs and 4-Hour UTC Analytics Delays With Honest Null Semantics](https://dev.to/kanta13jp1/handling-paid-api-cutoffs-and-4-hour-utc-analytics-delays-with-honest-null-semantics-1h7c) — dev.to
 - [10-Gate Meta-Monitor Telemetry: Keeping Uninstrumented Events Null While Eliminating Data Lag](https://kanta13jp1.hashnode.dev/10-gate-meta-monitor-telemetry-keeping-uninstrumented-events-null-while-eliminating-data-lag) — Hashnode
