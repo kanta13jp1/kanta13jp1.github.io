@@ -16,6 +16,8 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [自己引用で過去の速報を再接続する型と引用対比フックによるX検証設計](https://my-web-app-b67f4.web.app/blog/post?id=4e9a03c5-a459-40b8-8aeb-a753d59c5139) — 自分株式会社公式ブログ
+- [睡眠と運動の自己記録を医療情報と分けて毎日見守る10ゲート設計](https://my-web-app-b67f4.web.app/blog/post?id=e0253779-ebb2-47ac-a615-dca085a9f875) — 自分株式会社公式ブログ
 - [リプライ単独リンク保存率1.85倍と「実行条件＋日付差分」に見るX検証発信の設計](https://my-web-app-b67f4.web.app/blog/post?id=491fc459-f760-41fb-9e63-909e3f42c5b9) — 自分株式会社公式ブログ
 - [禁煙継続の記録を未報告のまま推測せず毎日監視する10ゲート運用設計](https://my-web-app-b67f4.web.app/blog/post?id=64171894-3312-4498-a898-00f3ddfb32c0) — 自分株式会社公式ブログ
 - [固定ツイート62万表示の構造と3行比較フックに見るX技術発信の緩急設計](https://my-web-app-b67f4.web.app/blog/post?id=a5294f2e-6b09-44f5-a00c-27056ba13eb7) — 自分株式会社公式ブログ
