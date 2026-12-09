@@ -16,6 +16,7 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [技術ツールの強い言い切り推奨と「軽量性」の実測短評に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=d96708e2-6c3c-4637-9ec4-95cab360298f) — 自分株式会社公式ブログ
 - [収益舞台裏の泥臭い開示とローカル応用連想に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e90775c4-d93e-409f-9e56-3c790bbb5c99) — 自分株式会社公式ブログ
 - [自分株式会社 Windows アプリ v1.0.13.1 を Cloud-First 不変タグで週次公開しました](https://my-web-app-b67f4.web.app/blog/post?id=551ce6f4-9f79-4966-8443-b7a4fe1d4800) — 自分株式会社公式ブログ
 - [一次ソースコード差分の抜粋提示と読者層への親近感共有に見るX発信設計](https://my-web-app-b67f4.web.app/blog/post?id=23d09973-eec1-4ef3-a77d-02cd12c5f531) — 自分株式会社公式ブログ
