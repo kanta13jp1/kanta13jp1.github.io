@@ -16,6 +16,8 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [収益舞台裏の泥臭い開示とローカル応用連想に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e90775c4-d93e-409f-9e56-3c790bbb5c99) — 自分株式会社公式ブログ
+- [自分株式会社 Windows アプリ v1.0.13.1 を Cloud-First 不変タグで週次公開しました](https://my-web-app-b67f4.web.app/blog/post?id=551ce6f4-9f79-4966-8443-b7a4fe1d4800) — 自分株式会社公式ブログ
 - [一次ソースコード差分の抜粋提示と読者層への親近感共有に見るX発信設計](https://my-web-app-b67f4.web.app/blog/post?id=23d09973-eec1-4ef3-a77d-02cd12c5f531) — 自分株式会社公式ブログ
 - [ブラウザで遊べるUnity WebGL戦略ミニゲーム HexCiv Mini v0.2 公開と戦闘予測の実装記録](https://my-web-app-b67f4.web.app/blog/post?id=27169f77-d909-49e0-be18-c0045ecf7ea5) — 自分株式会社公式ブログ
 - [軽量な実運用環境の報告と開発記事の引用2行フックによるX検証設計](https://my-web-app-b67f4.web.app/blog/post?id=9c09d8a4-771c-4d76-bbcd-b9daf017a2ac) — 自分株式会社公式ブログ
