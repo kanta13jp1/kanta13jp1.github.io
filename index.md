@@ -16,6 +16,8 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [固定ツイート62万表示の構造と3行比較フックに見るX技術発信の緩急設計](https://my-web-app-b67f4.web.app/blog/post?id=a5294f2e-6b09-44f5-a00c-27056ba13eb7) — 自分株式会社公式ブログ
+- [家事・日常タスクを「個人報告は推測せず」毎日監視できる10ゲート運用設計](https://my-web-app-b67f4.web.app/blog/post?id=22630998-d83f-42aa-ab50-609b2697a2cf) — 自分株式会社公式ブログ
 - [保存率1.5倍の「実機検証OSS解説」と速報反応型に見るX技術発信の役割分離](https://my-web-app-b67f4.web.app/blog/post?id=e3bdc4c4-8609-4e7b-8c34-7192cb407e66) — 自分株式会社公式ブログ
 - [WordPress・Wix 開発柱の集計遅延を解消した10ゲートリアルタイム監視の設計](https://my-web-app-b67f4.web.app/blog/post?id=bbb9a6f5-bed7-4270-b671-685bfa989aa2) — 自分株式会社公式ブログ
 - [X技術発信で実験過程と読者体験を守る「参照再現の手応えメモ」と「表示ノイズ除去の高速改善」](https://my-web-app-b67f4.web.app/blog/post?id=c9e0097c-29f5-46c0-8930-17ac7d058df7) — 自分株式会社公式ブログ
