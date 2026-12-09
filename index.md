@@ -16,6 +16,8 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [X技術発信で保存と引用を伸ばす「強い前提フック＋一次引用」と「公式コミット日付つき根拠スレッド」](https://my-web-app-b67f4.web.app/blog/post?id=8fe97e32-9ba7-4cc3-8ff0-d47968804daa) — 自分株式会社公式ブログ
+- [iOSアプリ公開前でも毎日進捗を監視する10ゲート準備度モニター（準備度70%の実測記録）](https://my-web-app-b67f4.web.app/blog/post?id=3ab0d992-cd8a-4804-9b3d-a3389327989b) — 自分株式会社公式ブログ
 - [X収益化と保存率を同時に引き上げる「結論先出し＋用語定義」と「現場問いかけ」の実践設計](https://my-web-app-b67f4.web.app/blog/post?id=860a01fe-9c21-4050-9d89-8cd6324ca193) — 自分株式会社公式ブログ
 - [無料体験と有料価値の境界を明確にし、月次支出削減・返済管理と同じ規律で個人開発の収益化を設計する](https://my-web-app-b67f4.web.app/blog/post?id=b0e26e9b-f7e4-495e-9a74-a9b2a550dea1) — 自分株式会社公式ブログ
 - [一次仕様を直接読んで実務に落とす：WCAG 2.2・OpenFeature・SLSA v1.0・Dart Format 4基準の共通原則](https://my-web-app-b67f4.web.app/blog/post?id=6c589ffe-95c7-4fe0-9d8e-7423bb27acf3) — 自分株式会社公式ブログ
