@@ -16,6 +16,9 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [ニッチ読者絞り込み＋検証環境共有と隠れクレジット喚起に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=9a1e94ef-39c5-4aca-86f4-11e3ec0ef4b4) — 自分株式会社公式ブログ
+- [全100柱 運用日報 #09（2026-12-10）：12/9 94/98達成と第9柱・第11柱の遅延解消](https://my-web-app-b67f4.web.app/blog/post?id=72ad8139-d844-4607-8e8d-2862c1bf8ec6) — 自分株式会社公式ブログ
+- [Hashnode の有料 GraphQL 制限と 4 時間更新遅延を乗り越えるリアルタイム監視設計](https://my-web-app-b67f4.web.app/blog/post?id=5e4a2c8a-63da-4fd5-8ead-9ecc00fc8fa9) — 自分株式会社公式ブログ
 - [課題直結OSSの無料公開宣言とAI委任の実証ビジュアルに見るX発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e64becff-bc72-47ae-b040-9ef5a6000525) — 自分株式会社公式ブログ
 - [TikTok Studio の集計遅延を動画別スナップショット差分で解消した監視設計](https://my-web-app-b67f4.web.app/blog/post?id=bdf3f9c4-539f-4916-82b4-4efc269a202e) — 自分株式会社公式ブログ
 - [技術ツールの強い言い切り推奨と「軽量性」の実測短評に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=d96708e2-6c3c-4637-9ec4-95cab360298f) — 自分株式会社公式ブログ
