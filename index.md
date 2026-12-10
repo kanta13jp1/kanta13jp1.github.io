@@ -16,6 +16,8 @@
 
 ## Latest Verified Guides (2026-12)
 
+- [X検証型発信の構造分析：Hugging Face定量配布・地域別展開・Web開発機能紹介の4事例](https://my-web-app-b67f4.web.app/blog/post?id=08beb3e5-8806-4b22-821b-01812c641344) — Clean Blog
+- [縦型動画6本の視覚検品・101柱UI検証・公開ラボ実操作を一貫で通す品質確認パイプライン](https://my-web-app-b67f4.web.app/blog/post?id=841ed119-4e5f-4186-939c-7e3b6ae74d1a) — Clean Blog
 - [Gemini API「Nano Banana 3」一次仕様まとめ——透過PNG・レイヤー分解・SynthIDの実務境界](https://note.com/kanta0930/n/naa53e2d7fa66) — Free note Guide
 - [反応の核を再提示する振り返り引用型と技術デモの入り口設計（第85柱分析）](https://my-web-app-b67f4.web.app/blog/post?id=fe41aa5b-6d74-48f9-b1e9-f9cad8bba96a) — Clean Blog
 - [未確認データを「0」にしない——100指標を破綻させず回す集計遅延ゼロ監視と誠実検証の実践設計](https://x.com/kanta13jp1/article/2130779201724932467) — X Article #12
